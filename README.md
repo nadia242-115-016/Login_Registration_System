@@ -1,5 +1,5 @@
 
-##  Login & Registration System 
+#  Login & Registration System 
 
 
 
@@ -7,13 +7,13 @@ A PHP & MySQL web application built with a focus on student record management (C
 
 ---
 
-### 📌 Project Overview
+###  Project Overview
 This web application provides a secure platform for user authentication and student record management. Users can register and log in securely, while authenticated users can manage student records through complete **CRUD (Create, Read, Update, Delete)** operations.  
 The system also includes an administrative dashboard to display student statistics and department-wise analytics using Chart.js.
 
 ---
 
-### 🚀 Key Features
+###  Key Features
 * **Complete Student CRUD Operations** (Create, Read, Update, Delete)
 * **Detailed Student Profile View**
 * **User Registration & Secure Login**
@@ -31,7 +31,7 @@ The system also includes an administrative dashboard to display student statisti
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 * **Backend:** PHP
 * **Database:** MySQL
 * **Frontend:** HTML5, CSS3, Bootstrap 5, Bootstrap Icons, Chart.js
@@ -56,7 +56,7 @@ The system also includes an administrative dashboard to display student statisti
 
 ---
 
-### 🗄️ Database Tables
+###  Database Tables
 The project uses a MySQL database named **`login_register`**.
 
 * **`students` (Main Entity):** `id`, `student_name`, `department`, `contact_number`, `email`, `address`, `created_at`
