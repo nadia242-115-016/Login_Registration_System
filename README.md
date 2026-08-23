@@ -1,5 +1,5 @@
 
-#  Login & Registration System 
+#  Login and Registration System 
 
 
 
